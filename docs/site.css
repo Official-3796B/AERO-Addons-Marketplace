@@ -1,0 +1,47 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f1f5f9;color:#112339;font:16px/1.5 system-ui,sans-serif}
+main{width:min(92%,35rem);margin:clamp(1rem,9vh,6rem) auto;padding:clamp(1.25rem,5vw,3rem);background:white;border:1px solid #d9e2eb;border-radius:22px;box-shadow:0 12px 45px #14283e0a}
+.brand{display:flex;gap:.65rem;align-items:center;font-weight:700}
+.brand span{background:#113658;color:white;border-radius:10px;font:600 30px/40px system-ui;width:40px;text-align:center}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);letter-spacing:-.05em;line-height:1.1;margin:2rem 0 .5rem}
+h2{font-size:1.18rem}
+p{color:#465b72;margin:0 0 1.5rem}
+.small,label,#status{font-size:.9rem}
+.small,#status{margin-top:.7rem}
+#status{margin-bottom:0;min-height:1.5rem;color:#a52e27}
+form{border-top:1px solid #d9e2eb;padding-top:1rem;margin-top:2rem}
+input,button,.button{font:inherit;padding:.75rem 1rem;border-radius:10px;border:1px solid #aab9ca}
+input{min-width:0;flex:1}
+button,.button{display:inline-block;font-weight:600;color:white;background:#155eb2;border-color:transparent;text-decoration:none;cursor:pointer}
+button:disabled{opacity:.65}
+button:hover,.button:hover{background:#103e7a}
+.row,nav{display:flex;gap:.6rem;align-items:center}
+.row{margin-top:.5rem}
+#reader:not([hidden]){display:flex;flex-direction:column;height:100vh;height:100dvh}
+nav{flex-wrap:wrap;background:#112339;padding:.6rem}
+nav input{min-width:9rem}
+nav button{padding:.65rem;background:#284766}
+#results{background:white;max-height:36vh;overflow:auto;padding:.5rem}
+#results button{display:block;width:100%;text-align:left;background:white;color:#113658}
+#results button:hover{background:#e9f3ff}
+iframe{border:0;flex:1;width:100%;background:white}
+@media(max-width:520px){nav input{order:4;flex-basis:100%}nav button{flex:1}nav{gap:.4rem}}
+main .button{margin:.25rem 0}
+@media(max-width:520px){nav button{font-size:.85rem;padding:.6rem .3rem}main .button{width:100%;text-align:center}}
+
+/* Persistent navigation is outside the sandbox so all devices can use it. */
+#reader-layout{display:flex;flex:1;min-height:0;overflow:hidden}
+#tabs{width:17rem;flex:none;overflow:auto;overscroll-behavior:contain;background:#edf3f8;border-right:1px solid #d9e2eb;padding:1rem .75rem}
+#tabs h2{font-size:.73rem;text-transform:uppercase;letter-spacing:.07em;color:#50657c;margin:1.1rem .5rem .3rem}
+#tabs h2:first-child{margin-top:0}
+#tabs button{display:block;width:100%;text-align:left;border:0;border-radius:7px;color:#28405a;background:transparent;padding:.55rem .65rem;font-size:.88rem;line-height:1.35}
+#tabs button:hover,#tabs button:focus-visible{background:#dfe9f3}
+#tabs button[aria-current="page"]{background:#155eb2;color:white}
+#reader-content{display:flex;min-width:0;min-height:0;flex:1;flex-direction:column}
+#breadcrumb{display:flex;align-items:center;gap:.7rem;justify-content:space-between;min-height:3rem;padding:.5rem 1rem;background:white;border-bottom:1px solid #d9e2eb;font-weight:600;font-size:.9rem}
+#breadcrumb button{font-size:.8rem;padding:.35rem .65rem;white-space:nowrap}
+#breadcrumb button[hidden]{display:none}
+#mobile-navigation{display:none}
+#page-select{width:100%;min-width:0;font:inherit;padding:.55rem;border:1px solid #aab9ca;border-radius:7px;color:#112339;background:white}
+iframe{min-height:0;min-width:0}
+@media(max-width:780px){#tabs{display:none}#mobile-navigation{display:flex;align-items:center;gap:.5rem;background:#edf3f8;padding:.5rem .75rem;border-bottom:1px solid #d9e2eb}#mobile-navigation label{font-weight:600;font-size:.75rem;white-space:nowrap}#breadcrumb{padding:.4rem .75rem;min-height:2.6rem}}

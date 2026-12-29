@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; frame-src 'self'; img-src data:; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>PlusLib Marketplace</title>
+<link rel="stylesheet" href="site.css?v=3">
+<script defer src="site.js?v=3"></script>
+</head>
+<body>
+<main id="landing">
+  <div class="brand"><span aria-hidden="true">+</span> PlusLib</div>
+  <h1>PlusLib Marketplace</h1>
+  <p>Choose the tools you need for your robot.</p>
+  <a class="button" href="https://github.com/Official-3796B/PlusLib-Marketplace/releases/latest">Download PlusLib ↗</a>
+  <a class="button" href="https://github.com/Official-3796B/PlusTune/releases/latest">Download PlusTune ↗</a>
+  <p class="small">Apple silicon Mac · Windows x64 · Linux x64</p>
+  <h2>Build an add-on</h2>
+  <p>The public developer SDK includes tools, fictional examples and a private submission workflow. No team password is needed to learn or contribute.</p>
+  <a class="button" href="https://github.com/Official-3796B/PlusLib-Developer-SDK">Developer SDK &amp; contributing guide ↗</a>
+  <form id="gate" autocomplete="off">
+    <h2>Team documentation</h2>
+    <label for="secret">Team password</label>
+    <div class="row"><input type="password" id="secret" maxlength="1024" required autocomplete="off" spellcheck="false">
+      <button id="unlock" type="submit">Unlock</button></div>
+    <p role="status" id="status"></p>
+  </form>
+</main>
+<section id="reader" hidden>
+  <nav aria-label="Reader controls">
+    <button id="home">PlusLib</button><button id="tune">PlusTune</button>
+    <input id="search" type="search" aria-label="Search documentation" placeholder="Search documentation">
+    <button id="sdk">Maintainer SDK ↓</button>
+    <button id="lock">Lock</button>
+  </nav>
+  <div id="results" hidden></div>
+  <div id="mobile-navigation"><label for="page-select">Documentation</label><select id="page-select" aria-label="Choose documentation tab"></select></div>
+  <div id="reader-layout">
+    <aside id="tabs" aria-label="Documentation tabs"></aside>
+    <div id="reader-content">
+      <div id="breadcrumb"><span id="page-title"></span><button id="feature-tuning" hidden>Jump to tuning ↓</button></div>
+      <iframe id="page" sandbox="allow-same-origin" title="Team documentation" referrerpolicy="no-referrer"></iframe>
+    </div>
+  </div>
+</section>
+</body>
+</html>
