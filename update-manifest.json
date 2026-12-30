@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.7.1",
+  "version": "0.7.2",
   "assets": {
-    "PlusLib-Marketplace-Linux-x64.zip": {
-      "size": 38621358,
-      "sha256": "0abea795b7f203f69d00b666196d069c083fd3996538508424e17390b94d79d1"
+    "AERO-Addons-Marketplace-Linux-x64.zip": {
+      "size": 38622271,
+      "sha256": "d1ff579f4ffac531f93e669998cbaf380d180d5037d362d37abdc51befc2f0fe"
     },
-    "PlusLib-Marketplace-Windows-x64.zip": {
-      "size": 21739654,
-      "sha256": "dc2e022501c3db52c38dd71b62d2d02f3bbf7b4dd1d6931dc7bdd6987117e514"
+    "AERO-Addons-Marketplace-Windows-x64.zip": {
+      "size": 21740253,
+      "sha256": "017fc6da8d029658199c12ee24fd53df9cd156662805f9968c03e7b7d527275b"
     },
-    "PlusLib-Marketplace-macOS-arm64.zip": {
-      "size": 21330368,
-      "sha256": "caf87d8a9720b1e1cb6c0cdf1779c0b240c0d7ebc8a1234b6155dec2ee07bf11"
+    "AERO-Addons-Marketplace-macOS-arm64.zip": {
+      "size": 21331366,
+      "sha256": "f36035632abbe3ad7b89a78e303889795bff76ef9e872320547360b783b2574b"
     }
   }
 }
