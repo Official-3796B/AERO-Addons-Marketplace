@@ -1,4 +1,4 @@
-# PlusLib Marketplace
+# AERO Addons Marketplace
 
 [Unlock the team documentation](https://official-3796b.github.io/PlusLib-Marketplace/). The catalog and its feature names, metadata and technical guidance require the team password.
 

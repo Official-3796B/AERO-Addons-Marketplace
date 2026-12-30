@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.7.0",
+  "version": "0.7.1",
   "assets": {
     "PlusLib-Marketplace-Linux-x64.zip": {
-      "size": 38623139,
-      "sha256": "420467ca977d20be632e1294a9f3fe37b91dd5764f124201ac31190023c9abf6"
+      "size": 38621358,
+      "sha256": "0abea795b7f203f69d00b666196d069c083fd3996538508424e17390b94d79d1"
     },
     "PlusLib-Marketplace-Windows-x64.zip": {
-      "size": 21740091,
-      "sha256": "6d91f164b4c9c742e56dd98f14e0631118c724c553596b23687079241e140108"
+      "size": 21739654,
+      "sha256": "dc2e022501c3db52c38dd71b62d2d02f3bbf7b4dd1d6931dc7bdd6987117e514"
     },
     "PlusLib-Marketplace-macOS-arm64.zip": {
-      "size": 21329555,
-      "sha256": "0a4edcb2dc1bc06ccaa2d47887ed5a087a0b6d06ea4ed7e9c2f06e31a9619878"
+      "size": 21330368,
+      "sha256": "caf87d8a9720b1e1cb6c0cdf1779c0b240c0d7ebc8a1234b6155dec2ee07bf11"
     }
   }
 }

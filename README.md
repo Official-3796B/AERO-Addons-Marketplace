@@ -1,4 +1,4 @@
-# PlusLib Marketplace
+# AERO Addons Marketplace
 
 Install the optional tools your robot needs. Download Marketplace for your platform from the [latest release](https://github.com/Official-3796B/PlusLib-Marketplace/releases/latest).
 
